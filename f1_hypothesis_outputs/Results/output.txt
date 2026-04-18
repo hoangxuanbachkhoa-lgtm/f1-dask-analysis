@@ -1,0 +1,268 @@
+
+Race sessions selected:
+    session_key          country_name  ...                 date_start  year
+0          9693             Australia  ...  2025-03-16T04:00:00+00:00  2025
+1          9998                 China  ...  2025-03-23T07:00:00+00:00  2025
+2         10006                 Japan  ...  2025-04-06T05:00:00+00:00  2025
+3         10014               Bahrain  ...  2025-04-13T15:00:00+00:00  2025
+4         10022          Saudi Arabia  ...  2025-04-20T17:00:00+00:00  2025
+5         10033         United States  ...  2025-05-04T20:00:00+00:00  2025
+6          9987                 Italy  ...  2025-05-18T13:00:00+00:00  2025
+7          9979                Monaco  ...  2025-05-25T13:00:00+00:00  2025
+8          9971                 Spain  ...  2025-06-01T13:00:00+00:00  2025
+9          9963                Canada  ...  2025-06-15T18:00:00+00:00  2025
+10         9955               Austria  ...  2025-06-29T13:00:00+00:00  2025
+11         9947        United Kingdom  ...  2025-07-06T14:00:00+00:00  2025
+12         9939               Belgium  ...  2025-07-27T13:00:00+00:00  2025
+13         9928               Hungary  ...  2025-08-03T13:00:00+00:00  2025
+14         9920           Netherlands  ...  2025-08-31T13:00:00+00:00  2025
+15         9912                 Italy  ...  2025-09-07T13:00:00+00:00  2025
+16         9904            Azerbaijan  ...  2025-09-21T11:00:00+00:00  2025
+17         9896             Singapore  ...  2025-10-05T12:00:00+00:00  2025
+18         9888         United States  ...  2025-10-19T19:00:00+00:00  2025
+19         9877                Mexico  ...  2025-10-26T20:00:00+00:00  2025
+20         9869                Brazil  ...  2025-11-09T17:00:00+00:00  2025
+21         9858         United States  ...  2025-11-23T04:00:00+00:00  2025
+22         9850                 Qatar  ...  2025-11-30T16:00:00+00:00  2025
+23         9839  United Arab Emirates  ...  2025-12-07T13:00:00+00:00  2025
+
+[24 rows x 5 columns]
+
+Fetching session_key=9693 ...
+
+Fetching session_key=9998 ...
+
+Fetching session_key=10006 ...
+
+Fetching session_key=10014 ...
+
+Fetching session_key=10022 ...
+Skip drivers {'session_key': 10022} -> HTTP 429
+
+Fetching session_key=10033 ...
+Skip laps {'session_key': 10033} -> HTTP 429
+Skip pit {'session_key': 10033} -> HTTP 429
+Skip intervals {'session_key': 10033} -> HTTP 429
+Skip race_control {'session_key': 10033} -> HTTP 429
+Skip session_result {'session_key': 10033} -> HTTP 429
+Skip drivers {'session_key': 10033} -> HTTP 429
+
+Fetching session_key=9987 ...
+Skip laps {'session_key': 9987} -> HTTP 429
+Skip pit {'session_key': 9987} -> HTTP 429
+Skip intervals {'session_key': 9987} -> HTTP 429
+Skip race_control {'session_key': 9987} -> HTTP 429
+Skip session_result {'session_key': 9987} -> HTTP 429
+Skip drivers {'session_key': 9987} -> HTTP 429
+
+Fetching session_key=9979 ...
+Skip laps {'session_key': 9979} -> HTTP 429
+Skip pit {'session_key': 9979} -> HTTP 429
+Skip intervals {'session_key': 9979} -> HTTP 429
+Skip race_control {'session_key': 9979} -> HTTP 429
+Skip session_result {'session_key': 9979} -> HTTP 429
+Skip drivers {'session_key': 9979} -> HTTP 429
+
+Fetching session_key=9971 ...
+
+Fetching session_key=9963 ...
+
+Fetching session_key=9955 ...
+
+Fetching session_key=9947 ...
+
+Fetching session_key=9939 ...
+
+Fetching session_key=9928 ...
+Skip laps {'session_key': 9928} -> HTTP 429
+Skip pit {'session_key': 9928} -> HTTP 429
+Skip intervals {'session_key': 9928} -> HTTP 429
+Skip race_control {'session_key': 9928} -> HTTP 429
+Skip session_result {'session_key': 9928} -> HTTP 429
+Skip drivers {'session_key': 9928} -> HTTP 429
+
+Fetching session_key=9920 ...
+Skip laps {'session_key': 9920} -> HTTP 429
+Skip pit {'session_key': 9920} -> HTTP 429
+Skip intervals {'session_key': 9920} -> HTTP 429
+Skip race_control {'session_key': 9920} -> HTTP 429
+Skip session_result {'session_key': 9920} -> HTTP 429
+Skip drivers {'session_key': 9920} -> HTTP 429
+
+Fetching session_key=9912 ...
+Skip laps {'session_key': 9912} -> HTTP 429
+Skip pit {'session_key': 9912} -> HTTP 429
+Skip intervals {'session_key': 9912} -> HTTP 429
+Skip race_control {'session_key': 9912} -> HTTP 429
+Skip session_result {'session_key': 9912} -> HTTP 429
+Skip drivers {'session_key': 9912} -> HTTP 429
+
+Fetching session_key=9904 ...
+Skip laps {'session_key': 9904} -> HTTP 429
+Skip pit {'session_key': 9904} -> HTTP 429
+Skip intervals {'session_key': 9904} -> HTTP 429
+Skip race_control {'session_key': 9904} -> HTTP 429
+Skip session_result {'session_key': 9904} -> HTTP 429
+Skip drivers {'session_key': 9904} -> HTTP 429
+
+Fetching session_key=9896 ...
+Skip laps {'session_key': 9896} -> HTTP 429
+Skip pit {'session_key': 9896} -> HTTP 429
+Skip intervals {'session_key': 9896} -> HTTP 429
+Skip race_control {'session_key': 9896} -> HTTP 429
+Skip session_result {'session_key': 9896} -> HTTP 429
+Skip drivers {'session_key': 9896} -> HTTP 429
+
+Fetching session_key=9888 ...
+Skip laps {'session_key': 9888} -> HTTP 429
+Skip pit {'session_key': 9888} -> HTTP 429
+Skip intervals {'session_key': 9888} -> HTTP 429
+Skip race_control {'session_key': 9888} -> HTTP 429
+Skip session_result {'session_key': 9888} -> HTTP 429
+Skip drivers {'session_key': 9888} -> HTTP 429
+
+Fetching session_key=9877 ...
+Skip laps {'session_key': 9877} -> HTTP 429
+Skip pit {'session_key': 9877} -> HTTP 429
+Skip intervals {'session_key': 9877} -> HTTP 429
+Skip race_control {'session_key': 9877} -> HTTP 429
+Skip session_result {'session_key': 9877} -> HTTP 429
+Skip drivers {'session_key': 9877} -> HTTP 429
+
+Fetching session_key=9869 ...
+Skip laps {'session_key': 9869} -> HTTP 429
+Skip pit {'session_key': 9869} -> HTTP 429
+Skip intervals {'session_key': 9869} -> HTTP 429
+Skip race_control {'session_key': 9869} -> HTTP 429
+Skip session_result {'session_key': 9869} -> HTTP 429
+Skip drivers {'session_key': 9869} -> HTTP 429
+
+Fetching session_key=9858 ...
+Skip laps {'session_key': 9858} -> HTTP 429
+Skip pit {'session_key': 9858} -> HTTP 429
+Skip intervals {'session_key': 9858} -> HTTP 429
+Skip race_control {'session_key': 9858} -> HTTP 429
+Skip session_result {'session_key': 9858} -> HTTP 429
+Skip drivers {'session_key': 9858} -> HTTP 429
+
+Fetching session_key=9850 ...
+Skip laps {'session_key': 9850} -> HTTP 429
+Skip pit {'session_key': 9850} -> HTTP 429
+Skip intervals {'session_key': 9850} -> HTTP 429
+Skip race_control {'session_key': 9850} -> HTTP 429
+Skip session_result {'session_key': 9850} -> HTTP 429
+Skip drivers {'session_key': 9850} -> HTTP 429
+
+Fetching session_key=9839 ...
+Skip laps {'session_key': 9839} -> HTTP 429
+Skip pit {'session_key': 9839} -> HTTP 429
+Skip intervals {'session_key': 9839} -> HTTP 429
+Skip race_control {'session_key': 9839} -> HTTP 429
+Skip session_result {'session_key': 9839} -> HTTP 429
+Skip drivers {'session_key': 9839} -> HTTP 429
+
+Downloaded table sizes:
+laps: (10468, 16)
+pit: (418, 8)
+intervals: (239106, 6)
+race_control: (952, 11)
+session_result: (199, 11)
+drivers: (179, 12)
+Saved: f1_hypothesis_outputs/sessions_selected.csv
+Saved: f1_hypothesis_outputs/laps_raw.csv
+Saved: f1_hypothesis_outputs/pit_raw.csv
+Saved: f1_hypothesis_outputs/intervals_raw.csv
+Saved: f1_hypothesis_outputs/race_control_raw.csv
+Saved: f1_hypothesis_outputs/session_result_raw.csv
+
+=== Hypothesis 11 ===
+  rank_group  avg_lap_time_std  median_lap_time_std  driver_count
+0   Bottom 5         12.351191             9.446505            17
+1      Top 5         13.127542            11.891417            10
+Saved: f1_hypothesis_outputs/h11_driver_lap_variance_detail.csv
+Saved: f1_hypothesis_outputs/h11_summary.csv
+Saved: f1_hypothesis_outputs/h11_bar_lap_variance.png
+
+=== Hypothesis 12 ===
+Correlation (avg pit lane duration vs avg finish position): 0.122
+   session_key     team_name  ...  pit_stop_count  avg_finish_position
+0         9693        Alpine  ...               5                 11.0
+1         9693  Aston Martin  ...               8                  6.0
+2         9693       Ferrari  ...              10                  9.0
+3         9693  Haas F1 Team  ...              10                 13.5
+4         9693   Kick Sauber  ...              10                  7.0
+
+[5 rows x 6 columns]
+Saved: f1_hypothesis_outputs/h12_team_pit_vs_finish.csv
+Saved: f1_hypothesis_outputs/h12_scatter_pit_vs_finish.png
+
+=== Hypothesis 13 ===
+Correlation (incident count vs result variability): -0.396
+   session_key  incident_count  finish_position_std  field_size
+0         9693              22             4.183300          14
+1         9939              29             5.916080          20
+2         9947              45             4.472136          15
+3         9955              11             4.760952          16
+4         9963               7             5.338539          18
+Saved: f1_hypothesis_outputs/h13_incidents_vs_result_variability.csv
+Saved: f1_hypothesis_outputs/h13_scatter_incidents_vs_variability.png
+
+=== Hypothesis 14 ===
+Early avg lap time:  98.989
+Middle avg lap time: 92.753
+Late avg lap time:   82.918
+Saved: f1_hypothesis_outputs/h14_avg_lap_time_by_lap.csv
+Saved: f1_hypothesis_outputs/h14_line_lap_time_trend.png
+
+=== Hypothesis 15 ===
+Using metric: gap_to_leader_seconds
+Early average gap: 23.385
+Late average gap:  33.110
+Gap widening? Yes
+Saved: f1_hypothesis_outputs/h15_gap_trend.csv
+Saved: f1_hypothesis_outputs/h15_line_gap_trend.png
+
+=== Conclusions ===
+H11 not clearly supported: Top drivers did not show lower lap time variance.
+H12 supported: Slower pit performance was associated with worse average finish positions.
+H13 weak or unsupported: More incidents did not clearly increase result variability.
+H14 supported: lap times generally improved as the race progressed.
+H15 supported: time gaps widened as the race progressed.
+
+Done. Check files in: /Users/khoahoang/Documents/f1_dwh/f1_hypothesis_outputs
+
+Saved: f1_hypothesis_outputs/h12_scatter_pit_vs_finish.png
+
+=== Hypothesis 13 ===
+Correlation (incident count vs result variability): -0.946
+   session_key  incident_count  finish_position_std  field_size
+0         9693              22             4.183300          14
+1         9998              12             4.760952          16
+2        10006               1             5.916080          20
+3        10014               3             5.338539          18
+4        10022              10             5.338539          18
+Saved: f1_hypothesis_outputs/h13_incidents_vs_result_variability.csv
+Saved: f1_hypothesis_outputs/h13_scatter_incidents_vs_variability.png
+
+=== Hypothesis 14 ===
+Early avg lap time:  96.839
+Middle avg lap time: 95.842
+Late avg lap time:   91.697
+Saved: f1_hypothesis_outputs/h14_avg_lap_time_by_lap.csv
+Saved: f1_hypothesis_outputs/h14_line_lap_time_trend.png
+
+=== Hypothesis 15 ===
+Using metric: gap_to_leader_seconds
+Early average gap: 22.832
+Late average gap:  33.285
+Gap widening? Yes
+Saved: f1_hypothesis_outputs/h15_gap_trend.csv
+Saved: f1_hypothesis_outputs/h15_line_gap_trend.png
+
+=== Conclusions ===
+H11 not clearly supported: Top drivers did not show lower lap time variance.
+H12 supported: Slower pit performance was associated with worse average finish positions.
+H13 weak or unsupported: More incidents did not clearly increase result variability.
+H14 supported: lap times generally improved as the race progressed.
+H15 supported: time gaps widened as the race progressed.
+

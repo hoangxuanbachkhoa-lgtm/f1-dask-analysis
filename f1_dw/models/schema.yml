@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_sessions
+    columns:
+      - name: session_key
+        tests: [not_null, unique]
+
+  - name: fact_laps
+    columns:
+      - name: session_key
+        tests: [not_null]
+      - name: driver_number
+        tests: [not_null]
+      - name: lap_number
+        tests: [not_null]
+
+  - name: fact_pit_stops
+    columns:
+      - name: session_key
+        tests: [not_null]
+      - name: driver_number
+        tests: [not_null]
+
+  - name: fact_intervals
+    columns:
+      - name: session_key
+        tests: [not_null]
+      - name: driver_number
+        tests: [not_null]
+
+  - name: fact_race_control
+    columns:
+      - name: session_key
+        tests: [not_null]
+
+  - name: fact_session_results
+    columns:
+      - name: session_key
+        tests: [not_null]
+      - name: driver_number
+        tests: [not_null]

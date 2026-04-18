@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>F1 Data Warehouse ERD</title>
+</head>
+<body>
+
+<h2>F1 Project ERD (Hypotheses 11–15)</h2>
+
+<div id="erd"></div>
+
+<script type="module">
+import mermaid from 'https://esm.sh/mermaid@11/dist/mermaid.esm.min.mjs';
+
+mermaid.initialize({ startOnLoad: true });
+
+const diagram = `
+erDiagram
+
+  dim_sessions {
+    int session_key PK
+    string session_name
+    string session_type
+    datetime date_start
+    int year
+  }
+
+  dim_drivers {
+    int driver_number PK
+    int session_key FK
+    string full_name
+    string team_name
+  }
+
+  fact_laps {
+    int session_key FK
+    int driver_number FK
+    int lap_number
+    float lap_duration
+  }
+
+  fact_pit_stops {
+    int session_key FK
+    int driver_number FK
+    float lane_duration
+  }
+
+  fact_intervals {
+    int session_key FK
+    int driver_number FK
+    float gap_to_leader
+  }
+
+  fact_race_control {
+    int session_key FK
+    string category
+    string message
+  }
+
+  fact_session_results {
+    int session_key FK
+    int driver_number FK
+    int position
+  }
+
+  dim_sessions ||--o{ dim_drivers : "has"
+  dim_sessions ||--o{ fact_laps : "contains"
+  dim_sessions ||--o{ fact_pit_stops : "contains"
+  dim_sessions ||--o{ fact_intervals : "tracks"
+  dim_sessions ||--o{ fact_race_control : "logs"
+  dim_sessions ||--o{ fact_session_results : "has"
+
+  dim_drivers ||--o{ fact_laps : "records"
+  dim_drivers ||--o{ fact_pit_stops : "makes"
+  dim_drivers ||--o{ fact_intervals : "produces"
+  dim_drivers ||--o{ fact_session_results : "finishes"
+`;
+
+document.getElementById("erd").innerHTML = await mermaid.render("erd-svg", diagram).then(r => r.svg);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_sessions
+      - name: raw_laps
+      - name: raw_pit
+      - name: raw_intervals
+      - name: raw_race_control
+      - name: raw_session_result

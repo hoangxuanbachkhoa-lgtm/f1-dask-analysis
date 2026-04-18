@@ -1,0 +1,200 @@
+position,driver_number,number_of_laps,points,dnf,dns,dsq,duration,gap_to_leader,meeting_key,session_key,full_name,team_name,name_acronym
+1.0,4,57.0,25.0,False,False,False,6126.304,0.0,1254,9693,Lando NORRIS,McLaren,NOR
+2.0,1,57.0,18.0,False,False,False,6127.199,0.895,1254,9693,Max VERSTAPPEN,Red Bull Racing,VER
+3.0,63,57.0,15.0,False,False,False,6134.785,8.481,1254,9693,George RUSSELL,Mercedes,RUS
+4.0,12,57.0,12.0,False,False,False,6136.439,10.135,1254,9693,Kimi ANTONELLI,Mercedes,ANT
+5.0,23,57.0,10.0,False,False,False,6139.077,12.773,1254,9693,Alexander ALBON,Williams,ALB
+6.0,18,57.0,8.0,False,False,False,6143.717,17.413,1254,9693,Lance STROLL,Aston Martin,STR
+7.0,27,57.0,6.0,False,False,False,6144.727,18.423,1254,9693,Nico HULKENBERG,Kick Sauber,HUL
+8.0,16,57.0,4.0,False,False,False,6146.13,19.826,1254,9693,Charles LECLERC,Ferrari,LEC
+9.0,81,57.0,2.0,False,False,False,6146.752,20.448,1254,9693,Oscar PIASTRI,McLaren,PIA
+10.0,44,57.0,1.0,False,False,False,6148.777,22.473,1254,9693,Lewis HAMILTON,Ferrari,HAM
+11.0,10,57.0,0.0,False,False,False,6152.806,26.502,1254,9693,Pierre GASLY,Alpine,GAS
+12.0,22,57.0,0.0,False,False,False,6156.188,29.884,1254,9693,Yuki TSUNODA,Racing Bulls,TSU
+13.0,31,57.0,0.0,False,False,False,6159.465,33.161,1254,9693,Esteban OCON,Haas F1 Team,OCO
+14.0,87,57.0,0.0,False,False,False,6166.655,40.351,1254,9693,Oliver BEARMAN,Haas F1 Team,BEA
+,30,46.0,0.0,True,False,False,,,1254,9693,Liam LAWSON,Red Bull Racing,LAW
+,5,45.0,0.0,True,False,False,,,1254,9693,Gabriel BORTOLETO,Kick Sauber,BOR
+,14,32.0,0.0,True,False,False,,,1254,9693,Fernando ALONSO,Aston Martin,ALO
+,55,0.0,0.0,True,False,False,,,1254,9693,Carlos SAINZ,Williams,SAI
+,7,0.0,0.0,True,False,False,,,1254,9693,Jack DOOHAN,Alpine,DOO
+,6,0.0,0.0,False,True,False,,,1254,9693,Isack HADJAR,Racing Bulls,HAD
+1.0,81,56.0,25.0,False,False,False,5455.026,0,1255,9998,Oscar PIASTRI,McLaren,PIA
+2.0,4,56.0,18.0,False,False,False,5464.774,9.748,1255,9998,Lando NORRIS,McLaren,NOR
+3.0,63,56.0,15.0,False,False,False,5466.123,11.097,1255,9998,George RUSSELL,Mercedes,RUS
+4.0,1,56.0,12.0,False,False,False,5471.682,16.656,1255,9998,Max VERSTAPPEN,Red Bull Racing,VER
+5.0,31,56.0,10.0,False,False,False,5504.995,49.969,1255,9998,Esteban OCON,Haas F1 Team,OCO
+6.0,12,56.0,8.0,False,False,False,5508.774,53.748,1255,9998,Kimi ANTONELLI,Mercedes,ANT
+7.0,23,56.0,6.0,False,False,False,5511.347,56.321,1255,9998,Alexander ALBON,Williams,ALB
+8.0,87,56.0,4.0,False,False,False,5516.329,61.303,1255,9998,Oliver BEARMAN,Haas F1 Team,BEA
+9.0,18,56.0,2.0,False,False,False,5525.23,70.204,1255,9998,Lance STROLL,Aston Martin,STR
+10.0,55,56.0,1.0,False,False,False,5531.413,76.387,1255,9998,Carlos SAINZ,Williams,SAI
+11.0,6,56.0,0.0,False,False,False,5533.901,78.875,1255,9998,Isack HADJAR,Racing Bulls,HAD
+12.0,30,56.0,0.0,False,False,False,5536.173,81.147,1255,9998,Liam LAWSON,Red Bull Racing,LAW
+13.0,7,56.0,0.0,False,False,False,5543.427,88.401,1255,9998,Jack DOOHAN,Alpine,DOO
+14.0,5,55.0,0.0,False,False,False,,+1 LAP,1255,9998,Gabriel BORTOLETO,Kick Sauber,BOR
+15.0,27,55.0,0.0,False,False,False,,+1 LAP,1255,9998,Nico HULKENBERG,Kick Sauber,HUL
+16.0,22,55.0,0.0,False,False,False,,+1 LAP,1255,9998,Yuki TSUNODA,Racing Bulls,TSU
+,14,4.0,0.0,True,False,False,,,1255,9998,Fernando ALONSO,Aston Martin,ALO
+,16,,0.0,False,False,True,,,1255,9998,Charles LECLERC,Ferrari,LEC
+,44,,0.0,False,False,True,,,1255,9998,Lewis HAMILTON,Ferrari,HAM
+,10,,0.0,False,False,True,,,1255,9998,Pierre GASLY,Alpine,GAS
+1.0,1,53.0,25.0,False,False,False,4926.983,0,1256,10006,Max VERSTAPPEN,Red Bull Racing,VER
+2.0,4,53.0,18.0,False,False,False,4928.406,1.423,1256,10006,Lando NORRIS,McLaren,NOR
+3.0,81,53.0,15.0,False,False,False,4929.112,2.129,1256,10006,Oscar PIASTRI,McLaren,PIA
+4.0,16,53.0,12.0,False,False,False,4943.08,16.097,1256,10006,Charles LECLERC,Ferrari,LEC
+5.0,63,53.0,10.0,False,False,False,4944.345,17.362,1256,10006,George RUSSELL,Mercedes,RUS
+6.0,12,53.0,8.0,False,False,False,4945.654,18.671,1256,10006,Kimi ANTONELLI,Mercedes,ANT
+7.0,44,53.0,6.0,False,False,False,4956.165,29.182,1256,10006,Lewis HAMILTON,Ferrari,HAM
+8.0,6,53.0,4.0,False,False,False,4964.117,37.134,1256,10006,Isack HADJAR,Racing Bulls,HAD
+9.0,23,53.0,2.0,False,False,False,4967.35,40.367,1256,10006,Alexander ALBON,Williams,ALB
+10.0,87,53.0,1.0,False,False,False,4981.512,54.529,1256,10006,Oliver BEARMAN,Haas F1 Team,BEA
+11.0,14,53.0,0.0,False,False,False,4984.316,57.333,1256,10006,Fernando ALONSO,Aston Martin,ALO
+12.0,22,53.0,0.0,False,False,False,4985.384,58.401,1256,10006,Yuki TSUNODA,Red Bull Racing,TSU
+13.0,10,53.0,0.0,False,False,False,4989.105,62.122,1256,10006,Pierre GASLY,Alpine,GAS
+14.0,55,53.0,0.0,False,False,False,5001.112,74.129,1256,10006,Carlos SAINZ,Williams,SAI
+15.0,7,53.0,0.0,False,False,False,5008.297,81.314,1256,10006,Jack DOOHAN,Alpine,DOO
+16.0,27,53.0,0.0,False,False,False,5008.94,81.957,1256,10006,Nico HULKENBERG,Kick Sauber,HUL
+17.0,30,53.0,0.0,False,False,False,5009.717,82.734,1256,10006,Liam LAWSON,Racing Bulls,LAW
+18.0,31,53.0,0.0,False,False,False,5010.421,83.438,1256,10006,Esteban OCON,Haas F1 Team,OCO
+19.0,5,53.0,0.0,False,False,False,5010.88,83.897,1256,10006,Gabriel BORTOLETO,Kick Sauber,BOR
+20.0,18,52.0,0.0,False,False,False,,+1 LAP,1256,10006,Lance STROLL,Aston Martin,STR
+1.0,81,57.0,25.0,False,False,False,5739.435,0.0,1257,10014,Oscar PIASTRI,McLaren,PIA
+2.0,63,57.0,18.0,False,False,False,5754.934,15.499,1257,10014,George RUSSELL,Mercedes,RUS
+3.0,4,57.0,15.0,False,False,False,5755.708,16.273,1257,10014,Lando NORRIS,McLaren,NOR
+4.0,16,57.0,12.0,False,False,False,5759.114,19.679,1257,10014,Charles LECLERC,Ferrari,LEC
+5.0,44,57.0,10.0,False,False,False,5767.428,27.993,1257,10014,Lewis HAMILTON,Ferrari,HAM
+6.0,1,57.0,8.0,False,False,False,5773.83,34.395,1257,10014,Max VERSTAPPEN,Red Bull Racing,VER
+7.0,10,57.0,6.0,False,False,False,5775.437,36.002,1257,10014,Pierre GASLY,Alpine,GAS
+8.0,31,57.0,4.0,False,False,False,5783.679,44.244,1257,10014,Esteban OCON,Haas F1 Team,OCO
+9.0,22,57.0,2.0,False,False,False,5784.496,45.061,1257,10014,Yuki TSUNODA,Red Bull Racing,TSU
+10.0,87,57.0,1.0,False,False,False,5787.029,47.594,1257,10014,Oliver BEARMAN,Haas F1 Team,BEA
+11.0,12,57.0,0.0,False,False,False,5787.451,48.016,1257,10014,Kimi ANTONELLI,Mercedes,ANT
+12.0,23,57.0,0.0,False,False,False,5788.274,48.839,1257,10014,Alexander ALBON,Williams,ALB
+13.0,6,57.0,0.0,False,False,False,5795.749,56.314,1257,10014,Isack HADJAR,Racing Bulls,HAD
+14.0,7,57.0,0.0,False,False,False,5797.241,57.806,1257,10014,Jack DOOHAN,Alpine,DOO
+15.0,14,57.0,0.0,False,False,False,5799.775,60.34,1257,10014,Fernando ALONSO,Aston Martin,ALO
+16.0,30,57.0,0.0,False,False,False,5803.87,64.435,1257,10014,Liam LAWSON,Racing Bulls,LAW
+17.0,18,57.0,0.0,False,False,False,5804.924,65.489,1257,10014,Lance STROLL,Aston Martin,STR
+18.0,5,57.0,0.0,False,False,False,5806.307,66.872,1257,10014,Gabriel BORTOLETO,Kick Sauber,BOR
+,55,45.0,0.0,True,False,False,,,1257,10014,Carlos SAINZ,Williams,SAI
+,27,,0.0,False,False,True,,,1257,10014,Nico HULKENBERG,Kick Sauber,HUL
+1.0,81,50.0,25.0,False,False,False,4866.758,0,1258,10022,,,
+2.0,1,50.0,18.0,False,False,False,4869.601,2.843,1258,10022,,,
+3.0,16,50.0,15.0,False,False,False,4874.862,8.104,1258,10022,,,
+4.0,4,50.0,12.0,False,False,False,4875.954,9.196,1258,10022,,,
+5.0,63,50.0,10.0,False,False,False,4893.994,27.236,1258,10022,,,
+6.0,12,50.0,8.0,False,False,False,4901.446,34.688,1258,10022,,,
+7.0,44,50.0,6.0,False,False,False,4905.831,39.073,1258,10022,,,
+8.0,55,50.0,4.0,False,False,False,4931.388,64.63,1258,10022,,,
+9.0,23,50.0,2.0,False,False,False,4933.273,66.515,1258,10022,,,
+10.0,6,50.0,1.0,False,False,False,4933.849,67.091,1258,10022,,,
+11.0,14,50.0,0.0,False,False,False,4942.675,75.917,1258,10022,,,
+12.0,30,50.0,0.0,False,False,False,4945.209,78.451,1258,10022,,,
+13.0,87,50.0,0.0,False,False,False,4945.952,79.194,1258,10022,,,
+14.0,31,50.0,0.0,False,False,False,4966.481,99.723,1258,10022,,,
+15.0,27,49.0,0.0,False,False,False,,+1 LAP,1258,10022,,,
+16.0,18,49.0,0.0,False,False,False,,+1 LAP,1258,10022,,,
+17.0,7,49.0,0.0,False,False,False,,+1 LAP,1258,10022,,,
+18.0,5,49.0,0.0,False,False,False,,+1 LAP,1258,10022,,,
+,22,1.0,0.0,True,False,False,,,1258,10022,,,
+,10,0.0,0.0,True,False,False,,,1258,10022,,,
+1.0,1,63.0,25.0,False,False,False,5493.199,0.0,1260,9987,Max VERSTAPPEN,Red Bull Racing,VER
+2.0,4,63.0,18.0,False,False,False,5499.308,6.109,1260,9987,Lando NORRIS,McLaren,NOR
+3.0,81,63.0,15.0,False,False,False,5506.155,12.956,1260,9987,Oscar PIASTRI,McLaren,PIA
+4.0,44,63.0,12.0,False,False,False,5507.555,14.356,1260,9987,Lewis HAMILTON,Ferrari,HAM
+5.0,23,63.0,10.0,False,False,False,5511.144,17.945,1260,9987,Alexander ALBON,Williams,ALB
+6.0,16,63.0,8.0,False,False,False,5513.973,20.774,1260,9987,Charles LECLERC,Ferrari,LEC
+7.0,63,63.0,6.0,False,False,False,5515.233,22.034,1260,9987,George RUSSELL,Mercedes,RUS
+8.0,55,63.0,4.0,False,False,False,5516.097,22.898,1260,9987,Carlos SAINZ,Williams,SAI
+9.0,6,63.0,2.0,False,False,False,5516.785,23.586,1260,9987,Isack HADJAR,Racing Bulls,HAD
+10.0,22,63.0,1.0,False,False,False,5519.645,26.446,1260,9987,Yuki TSUNODA,Red Bull Racing,TSU
+11.0,14,63.0,0.0,False,False,False,5520.449,27.25,1260,9987,Fernando ALONSO,Aston Martin,ALO
+12.0,27,63.0,0.0,False,False,False,5523.495,30.296,1260,9987,Nico HULKENBERG,Kick Sauber,HUL
+13.0,10,63.0,0.0,False,False,False,5524.623,31.424,1260,9987,Pierre GASLY,Alpine,GAS
+14.0,30,63.0,0.0,False,False,False,5525.71,32.511,1260,9987,Liam LAWSON,Racing Bulls,LAW
+15.0,18,63.0,0.0,False,False,False,5526.192,32.993,1260,9987,Lance STROLL,Aston Martin,STR
+16.0,43,63.0,0.0,False,False,False,5526.61,33.411,1260,9987,Franco COLAPINTO,Alpine,COL
+17.0,87,63.0,0.0,False,False,False,5527.007,33.808,1260,9987,Oliver BEARMAN,Haas F1 Team,BEA
+18.0,5,63.0,0.0,False,False,False,5531.771,38.572,1260,9987,Gabriel BORTOLETO,Kick Sauber,BOR
+,12,44.0,0.0,True,False,False,,,1260,9987,Kimi ANTONELLI,Mercedes,ANT
+,31,27.0,0.0,True,False,False,,,1260,9987,Esteban OCON,Haas F1 Team,OCO
+1.0,4,78.0,25.0,False,False,False,6033.843,0,1261,9979,Lando NORRIS,McLaren,NOR
+2.0,16,78.0,18.0,False,False,False,6036.974,3.131,1261,9979,Charles LECLERC,Ferrari,LEC
+3.0,81,78.0,15.0,False,False,False,6037.501,3.658,1261,9979,Oscar PIASTRI,McLaren,PIA
+4.0,1,78.0,12.0,False,False,False,6054.415,20.572,1261,9979,Max VERSTAPPEN,Red Bull Racing,VER
+5.0,44,78.0,10.0,False,False,False,6085.23,51.387,1261,9979,Lewis HAMILTON,Ferrari,HAM
+6.0,6,77.0,8.0,False,False,False,,+1 LAP,1261,9979,Isack HADJAR,Racing Bulls,HAD
+7.0,31,77.0,6.0,False,False,False,,+1 LAP,1261,9979,Esteban OCON,Haas F1 Team,OCO
+8.0,30,77.0,4.0,False,False,False,,+1 LAP,1261,9979,Liam LAWSON,Racing Bulls,LAW
+9.0,23,76.0,2.0,False,False,False,,+2 LAPS,1261,9979,Alexander ALBON,Williams,ALB
+10.0,55,76.0,1.0,False,False,False,,+2 LAPS,1261,9979,Carlos SAINZ,Williams,SAI
+11.0,63,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,George RUSSELL,Mercedes,RUS
+12.0,87,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Oliver BEARMAN,Haas F1 Team,BEA
+13.0,43,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Franco COLAPINTO,Alpine,COL
+14.0,5,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Gabriel BORTOLETO,Kick Sauber,BOR
+15.0,18,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Lance STROLL,Aston Martin,STR
+16.0,27,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Nico HULKENBERG,Kick Sauber,HUL
+17.0,22,76.0,0.0,False,False,False,,+2 LAPS,1261,9979,Yuki TSUNODA,Red Bull Racing,TSU
+18.0,12,75.0,0.0,False,False,False,,+3 LAPS,1261,9979,Kimi ANTONELLI,Mercedes,ANT
+,14,36.0,0.0,True,False,False,,,1261,9979,Fernando ALONSO,Aston Martin,ALO
+,10,7.0,0.0,True,False,False,,,1261,9979,Pierre GASLY,Alpine,GAS
+1.0,81,66.0,25.0,False,False,False,5577.375,0.0,1262,9971,Oscar PIASTRI,McLaren,PIA
+2.0,4,66.0,18.0,False,False,False,5579.846,2.471,1262,9971,Lando NORRIS,McLaren,NOR
+3.0,16,66.0,15.0,False,False,False,5587.83,10.455,1262,9971,Charles LECLERC,Ferrari,LEC
+4.0,63,66.0,12.0,False,False,False,5588.734,11.359,1262,9971,George RUSSELL,Mercedes,RUS
+5.0,27,66.0,10.0,False,False,False,5591.023,13.648,1262,9971,Nico HULKENBERG,Kick Sauber,HUL
+6.0,44,66.0,8.0,False,False,False,5592.883,15.508,1262,9971,Lewis HAMILTON,Ferrari,HAM
+7.0,6,66.0,6.0,False,False,False,5593.397,16.022,1262,9971,Isack HADJAR,Racing Bulls,HAD
+8.0,10,66.0,4.0,False,False,False,5595.257,17.882,1262,9971,Pierre GASLY,Alpine,GAS
+9.0,14,66.0,2.0,False,False,False,5598.939,21.564,1262,9971,Fernando ALONSO,Aston Martin,ALO
+10.0,1,66.0,1.0,False,False,False,5599.201,21.826,1262,9971,Max VERSTAPPEN,Red Bull Racing,VER
+11.0,30,66.0,0.0,False,False,False,5602.907,25.532,1262,9971,Liam LAWSON,Racing Bulls,LAW
+12.0,5,66.0,0.0,False,False,False,5603.371,25.996,1262,9971,Gabriel BORTOLETO,Kick Sauber,BOR
+13.0,22,66.0,0.0,False,False,False,5606.197,28.822,1262,9971,Yuki TSUNODA,Red Bull Racing,TSU
+14.0,55,66.0,0.0,False,False,False,5606.684,29.309,1262,9971,Carlos SAINZ,Williams,SAI
+15.0,43,66.0,0.0,False,False,False,5608.756,31.381,1262,9971,Franco COLAPINTO,Alpine,COL
+16.0,31,66.0,0.0,False,False,False,5609.572,32.197,1262,9971,Esteban OCON,Haas F1 Team,OCO
+17.0,87,66.0,0.0,False,False,False,5614.44,37.065,1262,9971,Oliver BEARMAN,Haas F1 Team,BEA
+,12,53.0,0.0,True,False,False,,,1262,9971,Kimi ANTONELLI,Mercedes,ANT
+,23,27.0,0.0,True,False,False,,,1262,9971,Alexander ALBON,Williams,ALB
+1.0,63,70.0,25.0,False,False,False,5512.688,0,1263,9963,George RUSSELL,Mercedes,RUS
+2.0,1,70.0,18.0,False,False,False,5512.916,0.228,1263,9963,Max VERSTAPPEN,Red Bull Racing,VER
+3.0,12,70.0,15.0,False,False,False,5513.702,1.014,1263,9963,Kimi ANTONELLI,Mercedes,ANT
+4.0,81,70.0,12.0,False,False,False,5514.797,2.109,1263,9963,Oscar PIASTRI,McLaren,PIA
+5.0,16,70.0,10.0,False,False,False,5516.13,3.442,1263,9963,Charles LECLERC,Ferrari,LEC
+6.0,44,70.0,8.0,False,False,False,5523.401,10.713,1263,9963,Lewis HAMILTON,Ferrari,HAM
+7.0,14,70.0,6.0,False,False,False,5523.66,10.972,1263,9963,Fernando ALONSO,Aston Martin,ALO
+8.0,27,70.0,4.0,False,False,False,5528.052,15.364,1263,9963,Nico HULKENBERG,Kick Sauber,HUL
+9.0,31,69.0,2.0,False,False,False,,+1 LAP,1263,9963,Esteban OCON,Haas F1 Team,OCO
+10.0,55,69.0,1.0,False,False,False,,+1 LAP,1263,9963,Carlos SAINZ,Williams,SAI
+11.0,87,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Oliver BEARMAN,Haas F1 Team,BEA
+12.0,22,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Yuki TSUNODA,Red Bull Racing,TSU
+13.0,43,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Franco COLAPINTO,Alpine,COL
+14.0,5,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Gabriel BORTOLETO,Kick Sauber,BOR
+15.0,10,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Pierre GASLY,Alpine,GAS
+16.0,6,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Isack HADJAR,Racing Bulls,HAD
+17.0,18,69.0,0.0,False,False,False,,+1 LAP,1263,9963,Lance STROLL,Aston Martin,STR
+18.0,4,66.0,0.0,True,False,False,,,1263,9963,Lando NORRIS,McLaren,NOR
+,30,53.0,0.0,True,False,False,,,1263,9963,Liam LAWSON,Racing Bulls,LAW
+,23,46.0,0.0,True,False,False,,,1263,9963,Alexander ALBON,Williams,ALB
+1.0,4,70.0,25.0,False,False,False,5027.693,0,1264,9955,Lando NORRIS,McLaren,NOR
+2.0,81,70.0,18.0,False,False,False,5030.388,2.695,1264,9955,Oscar PIASTRI,McLaren,PIA
+3.0,16,70.0,15.0,False,False,False,5047.513,19.82,1264,9955,Charles LECLERC,Ferrari,LEC
+4.0,44,70.0,12.0,False,False,False,5056.713,29.02,1264,9955,Lewis HAMILTON,Ferrari,HAM
+5.0,63,70.0,10.0,False,False,False,5090.089,62.396,1264,9955,George RUSSELL,Mercedes,RUS
+6.0,30,70.0,8.0,False,False,False,5095.447,67.754,1264,9955,Liam LAWSON,Racing Bulls,LAW
+7.0,14,69.0,6.0,False,False,False,,+1 LAP,1264,9955,Fernando ALONSO,Aston Martin,ALO
+8.0,5,69.0,4.0,False,False,False,,+1 LAP,1264,9955,Gabriel BORTOLETO,Kick Sauber,BOR
+9.0,27,69.0,2.0,False,False,False,,+1 LAP,1264,9955,Nico HULKENBERG,Kick Sauber,HUL
+10.0,31,69.0,1.0,False,False,False,,+1 LAP,1264,9955,Esteban OCON,Haas F1 Team,OCO
+11.0,87,69.0,0.0,False,False,False,,+1 LAP,1264,9955,Oliver BEARMAN,Haas F1 Team,BEA
+12.0,6,69.0,0.0,False,False,False,,+1 LAP,1264,9955,Isack HADJAR,Racing Bulls,HAD
+13.0,10,69.0,0.0,False,False,False,,+1 LAP,1264,9955,Pierre GASLY,Alpine,GAS
+14.0,18,69.0,0.0,False,False,False,,+1 LAP,1264,9955,Lance STROLL,Aston Martin,STR
+15.0,43,69.0,0.0,False,False,False,,+1 LAP,1264,9955,Franco COLAPINTO,Alpine,COL
+16.0,22,68.0,0.0,False,False,False,,+2 LAPS,1264,9955,Yuki TSUNODA,Red Bull Racing,TSU
+,23,15.0,0.0,True,False,False,,,1264,9955,Alexander ALBON,Williams,ALB
+,1,0.0,0.0,True,False,False,,,1264,9955,Max VERSTAPPEN,Red Bull Racing,VER
+,12,0.0,0.0,True,False,False,,,1264,9955,Kimi ANTONELLI,Mercedes,ANT
+,55,0.0,0.0,False,True,False,,,1264,9955,Carlos SAINZ,Williams,SAI
